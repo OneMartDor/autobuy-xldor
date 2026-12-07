@@ -20,11 +20,11 @@ pkg install git -y
 ```
 3. Clone this repo
 ```
-git clone https://github.com/OneMartDor/autobuy-xldor
+git clone https://github.com/purplemashu/me-cli-sunset
 ```
 4. Open the folder
 ```
-cd autobuy-xldor
+cd me-cli-sunset
 ```
 5. Setup
 ```
